@@ -1,0 +1,8 @@
+{
+  "rule": "File Integrity Monitoring",
+  "agent": "WindowsHost",
+  "event": "File modified",
+  "path": "C:\\Users\\TestUser\\Documents\\Monitored\\test.txt",
+  "severity": "Medium",
+  "timestamp": "2026-01-12T10:25:00Z"
+}
