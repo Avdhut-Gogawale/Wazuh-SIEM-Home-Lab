@@ -63,12 +63,17 @@ This process mirrors how **SOC analysts validate and triage alerts** in real env
 
 ##  Repository Structure
 Wazuh-SIEM-Home-Lab/
+<br>
 │
+<br>
 ├── README.md
-├── architecture/
+<br>
 ├── setup/
+<br>
 ├── configuration/
+<br>
 └── detection/
+<br>
 
 ## Key Learnings
 - Understanding of **SIEM architecture and data flow**
